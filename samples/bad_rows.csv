@@ -1,0 +1,10 @@
+row_id,gse,first_ucdp_date,submission_date,uad_version,is_resubmission,exception_approved
+X01,fannie,2026-13-01,2026-12-01,2.6,false,false
+X02,ginnie,2026-12-01,2026-12-01,2.6,false,false
+X03,fannie,2026-12-01,2026-12-01,3.0,false,false
+X04,fannie,2026-12-01,20261201,2.6,false,false
+X05,fannie,2026-12-01,2026-12-01,2.6,yes,False
+bad id!,fannie,2026-12-01,2026-12-01,2.6,false,false
+X07,fannie,2026-12-01
+X08,fannie,2026-12-01,2026-12-01,2.6,false,true,extra
+X09,fannie,2026-12-01,2026-12-01,3.6,false,false
