@@ -1,0 +1,7 @@
+row_id,gse,first_ucdp_date,submission_date,uad_version,is_resubmission,exception_approved
+D01,fannie,2027-03-01,2027-03-01,2.6,false,true
+D02,freddie,2027-05-19,2027-05-19,2.6,false,true
+D03,fannie,2027-04-01,2027-04-01,2.6,false,false
+D04,freddie,2027-04-01,2027-04-01,3.6,false,false
+D05,fannie,2027-02-28,2027-02-28,2.6,false,true
+D06,freddie,2027-05-20,2027-05-20,2.6,true,true
